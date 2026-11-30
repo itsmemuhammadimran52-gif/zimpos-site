@@ -1,0 +1,11 @@
+# Not part of the website
+secreeenshot/
+reference/
+node_modules/
+temp/
+tmp/
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+.env
