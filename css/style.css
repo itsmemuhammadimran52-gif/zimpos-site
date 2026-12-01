@@ -191,6 +191,23 @@ footer{padding:34px 0 96px;color:var(--muted);font-size:.92rem}
 
 .fab{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));min-height:48px;z-index:40;display:flex;align-items:center;gap:.5em;background:var(--wa);color:#fff;text-decoration:none;font:700 .95rem var(--head);padding:.75em 1.1em;border-radius:999px;box-shadow:0 10px 26px rgba(0,0,0,.28);transition:transform .25s}
 
+
+/* pricing */
+.plans{display:grid;gap:18px;margin:34px auto 0;max-width:840px}
+.plan{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px 24px}
+.plan h3{font-size:1.2rem;margin:0}
+.plan .price{font:800 clamp(2.5rem,10vw,3.2rem)/1.1 var(--head);letter-spacing:-.03em;margin:.45em 0 .1em}
+.cur{font-size:.42em;font-weight:700;color:var(--muted);margin-right:.3em;letter-spacing:0}
+.per{color:var(--muted);margin:0 0 .9em;font-size:1.02rem}
+.save{color:var(--teal-d);font-weight:600;margin:0 0 1.2em}
+.plan .btn{width:100%;min-height:52px;margin-top:auto}
+.plan.best{border:2px solid transparent;background:linear-gradient(#fff,#fff) padding-box,linear-gradient(120deg,#2563eb,#4acc9c) border-box;box-shadow:0 22px 54px rgba(74,204,156,.28)}
+.plan.best{position:relative}
+.badge{position:absolute;top:-15px;left:24px;display:inline-flex;align-items:center;gap:.5em;background:var(--navy);color:#fff;font:700 .8rem var(--body);padding:.45em 1em;border-radius:999px}
+.badge::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--mint)}
+@media(min-width:760px){.plans{grid-template-columns:1fr 1fr;align-items:stretch}.plan{padding:32px 30px}}
+@media(max-width:759px){.plan.best{order:-1}}
+
 /* sticky bottom bar (mobile only) */
 .sbar{display:none}
 @media(max-width:759px){
