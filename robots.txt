@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://itsmemuhammadimran52-gif.github.io/zimpos-site/sitemap.xml
